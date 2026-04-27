@@ -1,0 +1,6 @@
+{
+  "name": "Othello AI Blog",
+  "description": "A technical blog deep-diving into AI algorithms for Othello, including MCTS and Alpha-Beta Pruning with voice control integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
